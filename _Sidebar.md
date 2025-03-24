@@ -1,4 +1,4 @@
-# Resume Analysis Wiki
+﻿# Resume Analysis Wiki
 
 ### Getting Started
 * [[Home]]
